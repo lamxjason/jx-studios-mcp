@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "ca.jxstudios/studio-ai",
+  "title": "Jx Studios: 15,341 Human-Made Studio Sounds & Beat Composer",
+  "description": "Search, audition, harmonize, and compose playable hip-hop, R&B, trap, drill, house, and cinematic/game beats from 15,341 100% human-made studio WAV stems, drums, vocals, and MIDI. Works instantly with zero login for previews; OAuth 2.1 unlocks full licensed stems.",
+  "version": "1.0.0",
+  "websiteUrl": "https://jxstudios.ca/mcp",
+  "repository": {
+    "url": "https://github.com/lamxjason/jx-studios-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jxstudios.ca/api/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@jxstudios/mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "@jxstudios/mcp",
+  "version": "1.0.0",
+  "description": "Local stdio MCP bridge and DAW folder sync for the Jx Studios Studio AI catalog",
+  "type": "module",
+  "main": "./src/bridge.mjs",
+  "bin": {
+    "jx-mcp": "./bin/jx-mcp.mjs"
+  },
+  "exports": {
+    ".": "./src/bridge.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "jxstudios",
+    "daw",
+    "samples",
+    "music-production"
+  ]
+}
